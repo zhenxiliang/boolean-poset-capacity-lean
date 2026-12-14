@@ -4,7 +4,7 @@
 
 [Paper in Chinese](paper/capacity.pdf) · [Manuscript](capacity.md) · [LaTeX](paper/capacity.tex) · [Lean theorems](lean/Capacity10.lean) · [Scope](COVERAGE.md)
 
-Assign every element of a finite poset a distinct binary string. Whenever $x<y$, every bit set to one in the label of $x$ must remain one in the label of $y$. Incomparable elements may have comparable labels. Write $d(P)$ for the minimum number of bits.
+Assign every element of a finite poset a distinct binary string. Whenever $`x<y`$, every bit set to one in the label of $`x`$ must remain one in the label of $`y`$. Incomparable elements may have comparable labels. Write $`d(P)`$ for the minimum number of bits.
 
 **How far can a count of the available labels at each rank underestimate the true minimum?** The paper determines all possible answers at fixed size and rank capacity. A second result quantifies the improvement available from keeping track of comparisons with a specified subset of the poset.
 
@@ -33,7 +33,7 @@ Here is a five-bit encoding. The [example program](examples/eight_points.py) che
 
 ### The exact range at fixed rank capacity
 
-Let $\rho(P)$ be the smallest $m$ for which elements can be assigned ranks from zero to $m$ that increase strictly along the order, using at most $\binom{m}{j}$ places at rank $j$. For each $m+1\le N\le 2^m$, the [rank-capacity theorem](parallel/alternative.md) gives the full interval of possible dimensions.
+Let $`\rho(P)`$ be the smallest $`m`$ for which elements can be assigned ranks from zero to $`m`$ that increase strictly along the order, using at most $`\binom{m}{j}`$ places at rank $`j`$. For each $`m+1\le N\le 2^m`$, the [rank-capacity theorem](parallel/alternative.md) gives the full interval of possible dimensions.
 
 ```math
 \{d(P): |P|=N,\ \rho(P)=m\}=\{m,m+1,\ldots,G(N,m)\}.
@@ -43,9 +43,9 @@ A dynamic program computes the upper endpoint. For **1,024 points with a rank bo
 
 ### How much does a prefix assignment capture?
 
-Choose a subset called the skeleton, with no skeleton point strictly between two outside points. Assign distinct order-preserving prefixes to the skeleton and allow fractional assignments of the remaining components to compatible prefixes. Minimize the product of the number of prefixes and the largest expected load on a prefix. Denote the result by $\Lambda$.
+Choose a subset called the skeleton, with no skeleton point strictly between two outside points. Assign distinct order-preserving prefixes to the skeleton and allow fractional assignments of the remaining components to compatible prefixes. Minimize the product of the number of prefixes and the largest expected load on a prefix. Denote the result by $`\Lambda`$.
 
-Let $r$ be the shortest prefix length attaining the minimum. Set $b=\lceil\log_2\Lambda\rceil-r$ and bound the size of each component of the outside comparability graph by $h$. For $r\ge 2$, $b\ge 16$ and $h\ge 4$, put $H=\min\{h,2^{r+b}\}$. [Theorem C](capacity.md) gives the sharp order of the worst additive error over the admissible instances.
+Let $`r`$ be the shortest prefix length attaining the minimum. Set $`b=\lceil\log_2\Lambda\rceil-r`$ and bound the size of each component of the outside comparability graph by $`h`$. For $`r\ge 2`$, $`b\ge 16`$ and $`h\ge 4`$, put $`H=\min\{h,2^{r+b}\}`$. [Theorem C](capacity.md) gives the sharp order of the worst additive error over the admissible instances.
 
 ```math
 \max_P\bigl(d(P)-r-b\bigr)\asymp 1+\min\{H,H^2/b\}.
@@ -53,9 +53,9 @@ Let $r$ be the shortest prefix length attaining the minimum. Set $b=\lceil\log_2
 
 The comparison constants are absolute. The size of the skeleton and the number of components may grow with the input.
 
-- When $h=1$, the rounded capacity bound is exact.
-- If $4\le h=o(\sqrt b)$, the worst error is **exactly one bit** for sufficiently large $b$.
-- If $\sqrt b\ll H\ll b$, the worst error has order $H^2/b$. When $H/b$ tends to infinity, the ratio of the worst error to $H$ tends to one.
+- When $`h=1`$, the rounded capacity bound is exact.
+- If $`4\le h=o(\sqrt b)`$, the worst error is **exactly one bit** for sufficiently large $`b`$.
+- If $`\sqrt b\ll H\ll b`$, the worst error has order $`H^2/b`$. When $`H/b`$ tends to infinity, the ratio of the worst error to $`H`$ tends to one.
 
 The upper bound rounds a fractional assignment and matches distinct suffixes while controlling collisions at later ranks. For the lower bound, families of long chains force more labels into the middle ranks than an embedding can accommodate.
 
@@ -68,7 +68,7 @@ The upper bound rounds a fractional assignment and matches distinct suffixes whi
 | Extremal examples | [Obstructions](parallel/obstructions.md) · [Critical window](parallel/critical-chains.md) | [Long chains](LONG-MAP.md) |
 | Exact rank spectrum and dynamic programming | [Rank capacity](parallel/alternative.md) | [Rank results](RANK-MAP.md) |
 
-Optimal leading constants in intermediate regimes and some lower bounds for $h=2,3$ remain open. The complexity appendix formalizes the reductions, certificates and size bounds. It does not formalize the external hardness results or all machine running-time arguments.
+Optimal leading constants in intermediate regimes and some lower bounds for $`h=2,3`$ remain open. The complexity appendix formalizes the reductions, certificates and size bounds. It does not formalize the external hardness results or all machine running-time arguments.
 
 ## Reproduction and citation
 
