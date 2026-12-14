@@ -11,3 +11,5 @@ GPT 为参与推导、撰写、编程、形式化和自动核查的人工智能�
 本稿沿用前期研究的前缀线性规划和四点骨架。弱嵌入方向的早期问题可参阅 [MathOverflow 168099](https://mathoverflow.net/questions/168099/monotone-embedding-of-complete-binary-tree-in-hypercube)。Hall 婚配、局部引理、对称链分解、二项分布估计和矩阵分解等基础工具均不作首创主张。相关论文的适用范围详见[秩容量稿第 8 节](parallel/alternative.md)和[秩容量复核](reviews/rank.md)。
 
 形式化使用 [Lean 4.19.0](https://github.com/leanprover/lean4/tree/v4.19.0) 和 [Mathlib 指定提交](https://github.com/leanprover-community/mathlib4/tree/c44e0c8ee63ca166450922a373c7409c5d26b00b)，具体覆盖范围见[核验说明](COVERAGE.md)。第三方依赖与参考文献仍按各自原有许可使用。
+
+[商业授权申请 / Commercial licensing](COMMERCIAL.md)

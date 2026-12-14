@@ -4,6 +4,8 @@
 
 [Paper in Chinese](paper/capacity.pdf) · [Manuscript](capacity.md) · [LaTeX](paper/capacity.tex) · [Lean theorems](lean/Capacity10.lean) · [Scope](COVERAGE.md)
 
+**Commercial use requires prior authorization.** [Request a commercial license](COMMERCIAL.md) · [Noncommercial terms](LICENSE)
+
 Assign every element of a finite poset a distinct binary string. Whenever $`x<y`$, every bit set to one in the label of $`x`$ must remain one in the label of $`y`$. Incomparable elements may have comparable labels. Write $`d(P)`$ for the minimum number of bits.
 
 **How far can a count of the available labels at each rank underestimate the true minimum?** The paper determines all possible answers at fixed size and rank capacity. A second result quantifies the improvement available from keeping track of comparisons with a specified subset of the poset.
