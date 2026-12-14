@@ -1,0 +1,33 @@
+cff-version: "1.2.0"
+message: "Please cite the accompanying preprint and identify the commit used for verification."
+type: software
+title: "一般有限偏序集的布尔格弱嵌入与容量误差 — Lean 4 形式化证明"
+authors:
+  - name: "GPT"
+  - family-names: "甄"
+    given-names: "喜亮"
+  - family-names: "胡"
+    given-names: "涵"
+version: "0.2.0"
+license: "PolyForm-Noncommercial-1.0.0"
+keywords:
+  - extremal combinatorics
+  - Boolean lattice
+  - finite posets
+  - weak embeddings
+  - rank capacity
+  - formal verification
+  - Lean 4
+preferred-citation:
+  type: unpublished
+  title: "一般有限偏序集的布尔格弱嵌入与容量误差"
+  authors:
+    - name: "GPT"
+    - family-names: "甄"
+      given-names: "喜亮"
+    - family-names: "胡"
+      given-names: "涵"
+  year: 2026
+  month: 12
+  license: "CC-BY-NC-4.0"
+  notes: "研究预印本，2026 年 12 月 13 日，附 Lean 4 形式化证明。"

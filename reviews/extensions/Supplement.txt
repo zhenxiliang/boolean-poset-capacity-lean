@@ -1,0 +1,5 @@
+'RowExamples.table' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RowCheck.finite_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RowCheck.row_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AuditSupplement.dimensions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AuditSupplement.exact_log_row' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,5 @@
+'RankCut.Family.saturated_base' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RankCut.Family.any_band' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RankCut.Family.obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RankCut.Family.saturated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RankCut.Family.eleven' depends on axioms: [propext, Classical.choice, Quot.sound]

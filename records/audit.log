@@ -1,0 +1,9 @@
+Checked 199 source modules and 4157 theorem entries including private helpers
+Transitive axioms [propext, Quot.sound, Classical.choice]
+Route.theorem_A uses all 4 checked dependencies
+Route.theorem_B uses all 3 checked dependencies
+Route.theorem_C uses all 4 checked dependencies
+LongChains.Critical.criterion uses all 4 checked dependencies
+LongChains.Critical.critical_window uses all 2 checked dependencies
+OrdRanks.compute_G uses all 3 checked dependencies
+OrdRanks.BoxesGap.linear_gap uses all 2 checked dependencies

@@ -1,0 +1,30 @@
+# Local Lean builds and caches
+.lake/
+*.olean
+*.ilean
+*.olean.*
+*.trace
+*.c.o
+
+# Python caches
+__pycache__/
+*.py[cod]
+.venv/
+
+# TeX intermediates. The manuscript PDF is intentionally tracked.
+paper/*.aux
+paper/*.log
+paper/*.out
+paper/*.toc
+paper/*.xdv
+paper/*.fls
+paper/*.fdb_latexmk
+paper/*.synctex.gz
+
+# Local editor, OS and archive files
+.DS_Store
+._*
+.vscode/
+.idea/
+*.zip
+*.swp

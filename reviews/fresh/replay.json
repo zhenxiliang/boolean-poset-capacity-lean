@@ -1,0 +1,1160 @@
+{
+  "commit": "6caaee842e9495688c1567e78c0e68dbb96942aa",
+  "dependencies": {
+    "Cli": "02dbd02bc00ec4916e99b04b2245b30200e200d0",
+    "LeanSearchClient": "25078369972d295301f5a1e53c3e5850cf6d9d4c",
+    "Qq": "fa4f7f15d97591a9cf3aa7724ba371c7fc6dda02",
+    "aesop": "5d50b08dedd7d69b3d9b3176e0d58a23af228884",
+    "batteries": "f5d04a9c4973d401c8c92500711518f7c656f034",
+    "importGraph": "e6a9f0f5ee3ccf7443a0070f92b62f8db12ae82b",
+    "mathlib": "c44e0c8ee63ca166450922a373c7409c5d26b00b",
+    "plausible": "77e08eddc486491d7b9e470926b3dbe50319451a",
+    "proofwidgets": "c4919189477c3221e6a204008998b0d724f49904"
+  },
+  "dependencies_project": {
+    "BlocksBounds": [
+      "BlocksPack",
+      "SharpMiddle"
+    ],
+    "BlocksDecomposition": [
+      "BlocksBounds"
+    ],
+    "BlocksLP": [
+      "BlocksSparse"
+    ],
+    "BlocksPack": [
+      "BlocksQueue"
+    ],
+    "BlocksQueue": [
+      "BlocksLP",
+      "SharpChains"
+    ],
+    "BlocksSparse": [
+      "Dimension"
+    ],
+    "BooleanExtensions": [],
+    "Capacity10": [
+      "BlocksDecomposition",
+      "LongFinal",
+      "OrdBoundary",
+      "OrdBoxesGap",
+      "OrdCriticalSpan",
+      "OrdLinear",
+      "Prob13",
+      "ProbHeightRate",
+      "TenC",
+      "TenDP"
+    ],
+    "Dimension": [
+      "BooleanExtensions"
+    ],
+    "FourChains": [],
+    "LongAllocation": [
+      "LongAttain",
+      "LongGaussian"
+    ],
+    "LongAlternative": [
+      "LongBudget",
+      "LongInvariant"
+    ],
+    "LongAttain": [
+      "LongCriterion"
+    ],
+    "LongBand": [
+      "RankCut"
+    ],
+    "LongBins": [
+      "LongClipped"
+    ],
+    "LongBudget": [
+      "LongLimit"
+    ],
+    "LongCLT": [
+      "LongIntegral"
+    ],
+    "LongClipped": [
+      "LongCritical",
+      "LongInterface"
+    ],
+    "LongCone": [
+      "BlocksLP"
+    ],
+    "LongCriterion": [
+      "LongCriticalPacking"
+    ],
+    "LongCritical": [
+      "LongMills"
+    ],
+    "LongCriticalBudget": [
+      "LongCriticalLimit"
+    ],
+    "LongCriticalLimit": [
+      "LongAlternative",
+      "LongCriticalPacking"
+    ],
+    "LongCriticalPacking": [
+      "LongBins",
+      "LongCriticalUpper",
+      "LongGroups"
+    ],
+    "LongCriticalUpper": [
+      "LongCritical",
+      "LongMaximum"
+    ],
+    "LongDecimal": [
+      "LongCritical"
+    ],
+    "LongEmbedding": [
+      "LongFamily"
+    ],
+    "LongError": [
+      "LongSkeleton"
+    ],
+    "LongExamples": [
+      "LongBand",
+      "LongLP",
+      "TenLoss"
+    ],
+    "LongFamily": [
+      "LongCone",
+      "RankCut"
+    ],
+    "LongFinal": [
+      "LongAllocation",
+      "LongCriticalBudget",
+      "LongDecimal",
+      "LongIdentity",
+      "LongLower",
+      "LongTailIntegral",
+      "LongWorst",
+      "TenDiscrete"
+    ],
+    "LongGap": [
+      "TenOpt"
+    ],
+    "LongGaussian": [
+      "LongClipped",
+      "LongTruncation"
+    ],
+    "LongGroups": [
+      "LongTruncation"
+    ],
+    "LongIdentity": [
+      "LongGap"
+    ],
+    "LongIntegral": [
+      "LongNormal"
+    ],
+    "LongInterface": [
+      "LongMaximum"
+    ],
+    "LongInvariant": [
+      "ProbBase",
+      "TenMix",
+      "TenOpt"
+    ],
+    "LongLP": [
+      "LongEmbedding",
+      "LongMix",
+      "TenOpt"
+    ],
+    "LongLimit": [
+      "LongError"
+    ],
+    "LongLocal": [
+      "LongSharp"
+    ],
+    "LongLower": [
+      "LongExamples",
+      "LongTailGap"
+    ],
+    "LongMaximum": [
+      "LongPacking",
+      "LongSharp"
+    ],
+    "LongMiddle": [
+      "LongBand"
+    ],
+    "LongMills": [
+      "LongCLT"
+    ],
+    "LongMix": [
+      "LongPlan"
+    ],
+    "LongNormal": [
+      "LongLocal"
+    ],
+    "LongPacking": [
+      "LongRows"
+    ],
+    "LongPlan": [
+      "LongFamily"
+    ],
+    "LongProduct": [
+      "LongRemainder",
+      "SharpChains",
+      "SharpMiddle"
+    ],
+    "LongRectangle": [
+      "LongLP"
+    ],
+    "LongRemainder": [
+      "LongRectangle"
+    ],
+    "LongRows": [
+      "LongTiling",
+      "SharpPacking"
+    ],
+    "LongSharp": [
+      "LongExamples",
+      "LongGap",
+      "LongMiddle",
+      "SharpLoss"
+    ],
+    "LongSkeleton": [
+      "LongMaximum",
+      "TenMix"
+    ],
+    "LongTailGap": [
+      "LongGap",
+      "LongMiddle"
+    ],
+    "LongTailIntegral": [
+      "LongGaussian"
+    ],
+    "LongTiling": [
+      "LongProduct"
+    ],
+    "LongTruncation": [
+      "LongCritical"
+    ],
+    "LongWorst": [
+      "LongExamples"
+    ],
+    "OrdAmplify": [
+      "OrdPromise"
+    ],
+    "OrdBoundary": [
+      "OrdAmplify",
+      "OrdSchedule"
+    ],
+    "OrdBoxes": [
+      "OrdAmplify",
+      "TenCopyLimit",
+      "TenTwoLP"
+    ],
+    "OrdBoxesGap": [
+      "OrdBoxesRate"
+    ],
+    "OrdBoxesRate": [
+      "OrdBoxes"
+    ],
+    "OrdBuild": [
+      "OrdHeight"
+    ],
+    "OrdCentral": [
+      "OrdFull",
+      "OrdGreedy"
+    ],
+    "OrdClique": [
+      "OrdCorollaries"
+    ],
+    "OrdCliqueProof": [
+      "OrdClique"
+    ],
+    "OrdCompress": [
+      "OrdTable"
+    ],
+    "OrdCorollaries": [
+      "OrdSharpRank",
+      "OrdSpan"
+    ],
+    "OrdCriticalSpan": [
+      "OrdSmallSpan"
+    ],
+    "OrdDP": [
+      "OrdJoint"
+    ],
+    "OrdDelta": [
+      "OrdPotential"
+    ],
+    "OrdFill": [
+      "OrdRank"
+    ],
+    "OrdFull": [
+      "OrdCompress"
+    ],
+    "OrdGlobalMean": [
+      "OrdLocalMean"
+    ],
+    "OrdGreedy": [
+      "OrdHeightRange"
+    ],
+    "OrdGrowth": [
+      "OrdLogs"
+    ],
+    "OrdHead": [
+      "OrdPrefix"
+    ],
+    "OrdHeight": [
+      "OrdCompress"
+    ],
+    "OrdHeightRange": [
+      "OrdBuild"
+    ],
+    "OrdJoint": [
+      "OrdHead"
+    ],
+    "OrdLinear": [
+      "OrdGlobalMean"
+    ],
+    "OrdLocalMean": [
+      "OrdDelta"
+    ],
+    "OrdLogs": [
+      "OrdAmplify"
+    ],
+    "OrdPath": [
+      "Dimension"
+    ],
+    "OrdPotential": [
+      "OrdGrowth"
+    ],
+    "OrdPrefix": [
+      "OrdSuffix"
+    ],
+    "OrdPromise": [
+      "OrdCliqueProof"
+    ],
+    "OrdRank": [
+      "OrdPath"
+    ],
+    "OrdSchedule": [
+      "OrdGreedy"
+    ],
+    "OrdSearch": [
+      "OrdCompress"
+    ],
+    "OrdSharpRank": [
+      "OrdSlots"
+    ],
+    "OrdSlots": [
+      "OrdCentral"
+    ],
+    "OrdSmallSpan": [
+      "OrdCorollaries",
+      "OrdTrim"
+    ],
+    "OrdSpan": [
+      "OrdJoint"
+    ],
+    "OrdSpectrum": [
+      "OrdValues"
+    ],
+    "OrdStitch": [
+      "OrdStitchRoute"
+    ],
+    "OrdStitchHall": [
+      "TenStitchAPI"
+    ],
+    "OrdStitchRoute": [
+      "OrdStitchHall"
+    ],
+    "OrdSuffix": [
+      "OrdSpectrum"
+    ],
+    "OrdTable": [
+      "OrdDP"
+    ],
+    "OrdTrim": [
+      "OrdSpan"
+    ],
+    "OrdValues": [
+      "OrdFill"
+    ],
+    "Prob13": [
+      "Prob13Route",
+      "ProbEstimateBand",
+      "ProbHeightAssign"
+    ],
+    "Prob13Layer": [
+      "Prob13Matching"
+    ],
+    "Prob13Matching": [
+      "Prob13Scale"
+    ],
+    "Prob13Route": [
+      "Prob13Sweep"
+    ],
+    "Prob13Scale": [
+      "ProbMatching",
+      "TenJump"
+    ],
+    "Prob13Sweep": [
+      "Prob13Layer"
+    ],
+    "ProbBase": [],
+    "ProbBirkhoff": [
+      "ProbBase"
+    ],
+    "ProbEstimate": [
+      "LongGap",
+      "ProbEstimateWide"
+    ],
+    "ProbEstimateBand": [
+      "LongMiddle",
+      "SharpMiddle",
+      "TenBudget"
+    ],
+    "ProbEstimateWide": [
+      "ProbEstimateBand"
+    ],
+    "ProbGraph": [
+      "ProbSample"
+    ],
+    "ProbGroups": [
+      "ProbSplit"
+    ],
+    "ProbHeight": [
+      "ProbHeightLoad"
+    ],
+    "ProbHeightAssign": [
+      "ProbHeightWindow"
+    ],
+    "ProbHeightAxes": [
+      "ProbHeightHall",
+      "SharpChains"
+    ],
+    "ProbHeightBalance": [
+      "ProbHeightBox"
+    ],
+    "ProbHeightBox": [
+      "ProbHeightLocal"
+    ],
+    "ProbHeightCapacity": [
+      "ProbHeightAxes"
+    ],
+    "ProbHeightChart": [
+      "ProbHeightTree"
+    ],
+    "ProbHeightCoarse": [
+      "ProbHeightChart"
+    ],
+    "ProbHeightCut": [
+      "LongMiddle",
+      "ProbHeightGap"
+    ],
+    "ProbHeightExample": [
+      "ProbHeightLimit"
+    ],
+    "ProbHeightGap": [
+      "ProbHeightWide"
+    ],
+    "ProbHeightHall": [
+      "ProbHeightCoarse"
+    ],
+    "ProbHeightLarge": [
+      "ProbEstimate",
+      "ProbHeight"
+    ],
+    "ProbHeightLimit": [
+      "LongLimit",
+      "LongSharp",
+      "ProbHeightCut"
+    ],
+    "ProbHeightLoad": [
+      "ProbHeightAssign",
+      "ProbSample"
+    ],
+    "ProbHeightLocal": [
+      "ProbHeightLarge"
+    ],
+    "ProbHeightRate": [
+      "ProbHeightExample",
+      "ProbHeightUniform"
+    ],
+    "ProbHeightScale": [
+      "ProbHeightCapacity"
+    ],
+    "ProbHeightTree": [
+      "ProbHeightBalance"
+    ],
+    "ProbHeightUniform": [
+      "ProbHeightScale"
+    ],
+    "ProbHeightWide": [
+      "LongLP",
+      "OrdHeight"
+    ],
+    "ProbHeightWindow": [
+      "OrdHeight",
+      "ProbBirkhoff",
+      "ProbTail",
+      "TenAssign"
+    ],
+    "ProbLast": [
+      "ProbBirkhoff",
+      "ProbGroups"
+    ],
+    "ProbLocal": [
+      "ProbBase"
+    ],
+    "ProbMatching": [
+      "ProbLast"
+    ],
+    "ProbSample": [
+      "ProbScale"
+    ],
+    "ProbScale": [
+      "ProbTail"
+    ],
+    "ProbSplit": [
+      "ProbThin"
+    ],
+    "ProbTail": [
+      "ProbLocal"
+    ],
+    "ProbThin": [
+      "ProbGraph"
+    ],
+    "ProofAudit": [
+      "Capacity10"
+    ],
+    "RankCut": [],
+    "SharpChains": [],
+    "SharpFamily": [
+      "Dimension",
+      "FourChains",
+      "SharpMiddle"
+    ],
+    "SharpLP": [
+      "BlocksLP",
+      "SharpMaximum"
+    ],
+    "SharpLoss": [
+      "SharpLP",
+      "SharpWallis"
+    ],
+    "SharpMaximum": [
+      "SharpPacking"
+    ],
+    "SharpMiddle": [],
+    "SharpPacking": [
+      "SharpChains",
+      "SharpFamily"
+    ],
+    "SharpWallis": [
+      "SharpMiddle"
+    ],
+    "TenAssign": [
+      "TenColor",
+      "TenRoute",
+      "TenStarts"
+    ],
+    "TenBoxes": [
+      "OrdPath"
+    ],
+    "TenBudget": [
+      "TenJump"
+    ],
+    "TenC": [
+      "TenCor"
+    ],
+    "TenColor": [
+      "TenFloat",
+      "TenOpt"
+    ],
+    "TenCopies": [
+      "TenDouble"
+    ],
+    "TenCopyLimit": [
+      "TenExponent"
+    ],
+    "TenCor": [
+      "LongWorst",
+      "TenMain",
+      "TenSharp"
+    ],
+    "TenDP": [
+      "OrdSearch"
+    ],
+    "TenDefect": [
+      "TenError",
+      "TenStitchAPI"
+    ],
+    "TenDegrees": [
+      "TenDefect",
+      "TenJump"
+    ],
+    "TenDiscrete": [
+      "LongCriticalPacking",
+      "OrdStitch",
+      "TenRealize"
+    ],
+    "TenDouble": [
+      "TenJump",
+      "TenTwoLP"
+    ],
+    "TenDrift": [
+      "TenPaint"
+    ],
+    "TenEntropy": [
+      "TenCopies"
+    ],
+    "TenError": [
+      "TenMoment"
+    ],
+    "TenExponent": [
+      "TenRate"
+    ],
+    "TenFloat": [
+      "BlocksSparse"
+    ],
+    "TenGale": [
+      "BlocksLP"
+    ],
+    "TenJump": [
+      "BlocksPack"
+    ],
+    "TenLarge": [
+      "LongCone",
+      "OrdPath",
+      "TenColor",
+      "TenSlack"
+    ],
+    "TenLayer": [
+      "TenJump"
+    ],
+    "TenLocal": [
+      "TenBoxes"
+    ],
+    "TenLoss": [
+      "TenColor"
+    ],
+    "TenMain": [
+      "LongLower",
+      "ProbEstimate",
+      "TenAssign",
+      "TenNormalize"
+    ],
+    "TenMix": [
+      "BlocksLP"
+    ],
+    "TenMoment": [
+      "BlocksLP",
+      "ProbBase"
+    ],
+    "TenNormalize": [
+      "LongGap",
+      "TenBudget",
+      "TenLoss"
+    ],
+    "TenOpt": [
+      "BlocksPack"
+    ],
+    "TenPaint": [
+      "TenDegrees"
+    ],
+    "TenRate": [
+      "TenEntropy"
+    ],
+    "TenRealize": [
+      "TenDrift"
+    ],
+    "TenRoute": [
+      "ProbMatching",
+      "TenSweep"
+    ],
+    "TenSharp": [
+      "TenLarge",
+      "TenLoss"
+    ],
+    "TenSlack": [
+      "BlocksLP"
+    ],
+    "TenStarts": [
+      "TenBudget",
+      "TenFloat"
+    ],
+    "TenStitchAPI": [
+      "TenTracks"
+    ],
+    "TenStrips": [
+      "LongInterface",
+      "TenGale"
+    ],
+    "TenSweep": [
+      "TenLayer"
+    ],
+    "TenTracks": [
+      "TenStrips"
+    ],
+    "TenTwo": [
+      "TenLocal",
+      "TenMix"
+    ],
+    "TenTwoLP": [
+      "TenTwo"
+    ]
+  },
+  "lean": "Lean (version 4.19.0, arm64-apple-darwin23.6.0, commit 6caaee842e94, Release)",
+  "logs": {
+    "BlocksBounds": "'Blocks.four' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Blocks.five' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "BlocksDecomposition": "'Blocks.enlarge' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Blocks.local_iff' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "BlocksLP": "'Blocks.attained' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Blocks.sandwich' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "BlocksPack": "'Blocks.glue' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Blocks.pack' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Blocks.hall' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Blocks.singleton_pack' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Blocks.seven' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "BlocksQueue": "'Blocks.queue' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Blocks.suffix' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "BlocksSparse": "'Blocks.sparse' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Blocks.windows' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "BooleanExtensions": "'BooleanExtensions.weak_iff_separates' depends on axioms: [propext, Classical.choice, Quot.sound]\n'BooleanExtensions.extension_iff' depends on axioms: [propext, Classical.choice, Quot.sound]\n'BooleanExtensions.small_key' depends on axioms: [propext, Classical.choice, Quot.sound]\n'BooleanExtensions.capacity_mono' depends on axioms: [propext, Classical.choice, Quot.sound]\n'BooleanExtensions.compressed_iff' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "Capacity10": "'Route.packing' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Route.theorem_A' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Route.corollary_A1' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Route.theorem_B' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Route.theorem_C' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Route.exact_one' depends on axioms: [propext, Classical.choice, Quot.sound]\n'LargeBlock.leading_one' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Blocks.Lambda_invariant' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Blocks.rStar_invariant' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Route.independent_exact' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Route.dyadic_iff' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Slots.discrete' depends on axioms: [propext, Classical.choice, Quot.sound]\n'LongChains.Critical.criterion' depends on axioms: [propext, Classical.choice, Quot.sound]\n'LongChains.Critical.critical_window' depends on axioms: [propext, Classical.choice, Quot.sound]\n'OrdRanks.compute_G' depends on axioms: [propext, Classical.choice, Quot.sound]\n'OrdRanks.linear_term' depends on axioms: [propext, Classical.choice, Quot.sound]\n'OrdRanks.spectrum' depends on axioms: [propext, Classical.choice, Quot.sound]\n'OrdRanks.joint_spectrum' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Boxes.copy_limit' depends on axioms: [propext, Classical.choice, Quot.sound]\n'OrdRanks.BoxesGap.linear_gap' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "Dimension": "'BooleanExtensions.finite_code' depends on axioms: [propext, Classical.choice, Quot.sound]\n'BooleanExtensions.cap_zero' depends on axioms: [propext, Classical.choice, Quot.sound]\n'BooleanExtensions.project_capacity' depends on axioms: [propext, Classical.choice, Quot.sound]\n'BooleanExtensions.lift_count' depends on axioms: [propext, Classical.choice, Quot.sound]\n'BooleanExtensions.exact_capacity' depends on axioms: [propext, Classical.choice, Quot.sound]\n'BooleanExtensions.cost_le' depends on axioms: [propext, Classical.choice, Quot.sound]\n'BooleanExtensions.minimax' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "FourChains": "'FourChains.separated' depends on axioms: [propext, Classical.choice, Quot.sound]\n'FourChains.rank_cut' depends on axioms: [propext, Classical.choice, Quot.sound]\n'FourChains.upper' depends on axioms: [propext, Classical.choice, Quot.sound]\n'FourChains.at_eleven' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "LongAllocation": "'LongChains.Critical.allocation' depends on axioms: [propext, Classical.choice, Quot.sound]\n'LongChains.Critical.criterion_integral' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "LongAlternative": "'LongChains.strongest_spec' depends on axioms: [propext, Classical.choice, Quot.sound]\n'LongChains.strongest_limit' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "LongAttain": "'LongChains.Critical.group_criterion' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "LongBand": "'LongChains.tail_bound' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "LongBins": "'LongChains.Critical.finite_boxes' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "LongBudget": "'LongChains.weighted_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "LongCLT": "'LongChains.Critical.tail_tends' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "LongClipped": "'LongChains.Critical.area_clip' depends on axioms: [propext, Classical.choice, Quot.sound]\n'LongChains.Critical.cuts_eventually' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "LongCone": "'Blocks.Feasible.cone_lower' depends on axioms: [propext, Classical.choice, Quot.sound]\n'BooleanExtensions.dim_gt_of_no_code' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "LongCriterion": "'LongChains.Critical.necessary' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "LongCritical": "'LongChains.Critical.F_least' depends on axioms: [propext, Classical.choice, Quot.sound]\n'LongChains.Critical.J_scale' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "LongCriticalBudget": "'LongChains.Critical.strongest_critical' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "LongCriticalLimit": "'LongChains.Critical.row_limits' depends on axioms: [propext, Classical.choice, Quot.sound]\n'LongChains.Critical.critical_loss' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "LongCriticalPacking": "'LongChains.Critical.standard_lower_limit' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "LongCriticalUpper": "'LongChains.Critical.upper' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "LongDecimal": "'LongChains.Critical.critical_decimal' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "LongEmbedding": "'LongChains.delete_common' depends on axioms: [propext, Classical.choice, Quot.sound]\n'LongChains.toFamily' depends on axioms: [propext, Quot.sound]\n'LongChains.rank_impossible' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "LongError": "'LongChains.slack_error' depends on axioms: [propext, Classical.choice, Quot.sound]\n'LongChains.scaled_error' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "LongExamples": "'LongChains.target_example' depends on axioms: [propext, Classical.choice, Quot.sound]\n'LongChains.full_base' depends on axioms: [propext, Classical.choice, Quot.sound]\n'LongChains.full_capacity' depends on axioms: [propext, Classical.choice, Quot.sound]\n'LongChains.full_mem' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "LongFamily": "'LongChains.components' depends on axioms: [propext, Classical.choice, Quot.sound]\n'LongChains.card_V' depends on axioms: [propext, Classical.choice, Quot.sound]\n'LongChains.skeleton_size' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "LongFinal": "'LongChains.Critical.criterion' depends on axioms: [propext, Classical.choice, Quot.sound]\n'LongChains.Critical.continuous_allocation' depends on axioms: [propext, Classical.choice, Quot.sound]\n'LongChains.Critical.critical_window' depends on axioms: [propext, Classical.choice, Quot.sound]\n'LongChains.Critical.critical_capacity' depends on axioms: [propext, Classical.choice, Quot.sound]\n'LongChains.Critical.critical_skeleton' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "LongGap": "'Blocks.E_le' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Blocks.Delta_le' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Blocks.gap_log' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "LongGaussian": "'LongChains.Critical.tail_integral' depends on axioms: [propext, Classical.choice, Quot.sound]\n'LongChains.Critical.R_integral' depends on axioms: [propext, Classical.choice, Quot.sound]\n'LongChains.Critical.J_integral' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "LongGroups": "'LongChains.Critical.strict_groups' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "LongIdentity": "'Blocks.delta_eq' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "LongIntegral": "'LongChains.Critical.riemann' depends on axioms: [propext, Classical.choice, Quot.sound]\n'LongChains.Critical.layer_sum' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "LongInterface": "",
+    "LongInvariant": "'Blocks.Lambda_invariant' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Blocks.rStar_invariant' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "LongLP": "'LongChains.lambda_exact' depends on axioms: [propext, Classical.choice, Quot.sound]\n'LongChains.star_exact' depends on axioms: [propext, Classical.choice, Quot.sound]\n'LongChains.original_lambda' depends on axioms: [propext, Classical.choice, Quot.sound]\n'LongChains.original_star' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "LongLimit": "'LongChains.max_asymptotic' depends on axioms: [propext, Classical.choice, Quot.sound]\n'LongChains.forbidden_asymptotic' depends on axioms: [propext, Classical.choice, Quot.sound]\n'LongChains.standard_asymptotic' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "LongLocal": "'LongChains.Critical.log_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "LongLower": "'LongChains.witness_slacks' depends on axioms: [propext, Classical.choice, Quot.sound]\n'LongChains.theorem_B_lower' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "LongMaximum": "'LongChains.maximum_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]\n'LongChains.max_shift' depends on axioms: [propext, Classical.choice, Quot.sound]\n'LongChains.exceeds' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "LongMiddle": "'LongChains.middle_largest' depends on axioms: [propext, Classical.choice, Quot.sound]\n'LongChains.middle_mass' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "LongMills": "'LongChains.Critical.mills_lower' depends on axioms: [propext, Classical.choice, Quot.sound]\n'LongChains.Critical.rise' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "LongMix": "'LongChains.mix_feasible' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "LongNormal": "'LongChains.Critical.uniform_local' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "LongPacking": "'LongChains.Tiling.lower' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "LongPlan": "'LongChains.plan_mono' depends on axioms: [propext, Classical.choice, Quot.sound]\n'LongChains.plan_key' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "LongProduct": "'LongChains.width_count' depends on axioms: [propext, Classical.choice, Quot.sound]\n'LongChains.area_count' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "LongRectangle": "'LongChains.Rectangle.rectangle' depends on axioms: [propext, Classical.choice, Quot.sound]\n'LongChains.Rectangle.mono' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "LongRemainder": "'LongChains.Rectangle.slot_bound' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "LongRows": "'LongChains.standard_iff' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "LongSharp": "'LongChains.central_estimate' depends on axioms: [propext, Classical.choice, Quot.sound]\n'LongChains.explicit_lower' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "LongSkeleton": "'LongChains.alternate_skeleton' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "LongTailGap": "'LongChains.short_fraction' depends on axioms: [propext, Classical.choice, Quot.sound]\n'LongChains.long_gaps' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "LongTailIntegral": "'LongChains.Critical.cutoff_integral' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "LongTiling": "'LongChains.tiling_exists' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "LongTruncation": "'LongChains.Critical.truncation' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "LongWorst": "'LongChains.full_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]\n'LongChains.full_witness' depends on axioms: [propext, Classical.choice, Quot.sound]\n'LongChains.worst_lower' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "Mathlib.Analysis.Asymptotics.SpecificAsymptotics": "",
+    "Mathlib.Analysis.Calculus.Deriv.Prod": "",
+    "Mathlib.Analysis.Calculus.FDeriv.Extend": "",
+    "Mathlib.Analysis.Calculus.InverseFunctionTheorem.ApproximatesLinearOn": "",
+    "Mathlib.Analysis.Calculus.InverseFunctionTheorem.Deriv": "",
+    "Mathlib.Analysis.Calculus.InverseFunctionTheorem.FDeriv": "",
+    "Mathlib.Analysis.PSeries": "",
+    "Mathlib.Analysis.SpecialFunctions.BinaryEntropy": "",
+    "Mathlib.Analysis.SpecialFunctions.Complex.LogDeriv": "",
+    "Mathlib.Analysis.SpecialFunctions.Integrals": "",
+    "Mathlib.Analysis.SpecialFunctions.Log.NegMulLog": "",
+    "Mathlib.Analysis.SpecialFunctions.Pow.Deriv": "",
+    "Mathlib.Analysis.SpecialFunctions.Stirling": "",
+    "Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan": "",
+    "Mathlib.Analysis.SpecialFunctions.Trigonometric.ArctanDeriv": "",
+    "Mathlib.Analysis.SpecialFunctions.Trigonometric.Bounds": "",
+    "Mathlib.Analysis.SpecialFunctions.Trigonometric.Complex": "",
+    "Mathlib.Analysis.SpecialFunctions.Trigonometric.ComplexDeriv": "",
+    "Mathlib.Analysis.SpecialFunctions.Trigonometric.Series": "",
+    "Mathlib.Analysis.SumOverResidueClass": "",
+    "Mathlib.Data.Rat.Sqrt": "",
+    "Mathlib.Data.Real.Irrational": "",
+    "Mathlib.Data.Real.Pi.Bounds": "",
+    "Mathlib.Data.Real.Pi.Wallis": "",
+    "Mathlib.MeasureTheory.Integral.IntervalIntegral.IntegrationByParts": "",
+    "Mathlib.NumberTheory.DiophantineApproximation.Basic": "",
+    "OrdAmplify": "'OrdRanks.prefix_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]\n'OrdRanks.copies_spec' depends on axioms: [propext, Classical.choice, Quot.sound]\n'OrdRanks.amplification' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "OrdBoundary": "'OrdRanks.forced_cube' depends on axioms: [propext, Classical.choice, Quot.sound]\n'OrdRanks.small_suffix' depends on axioms: [propext, Classical.choice, Quot.sound]\n'OrdRanks.zero_suffix_range' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "OrdBoxes": "'OrdRanks.BoxesGap.single_dim' depends on axioms: [propext, Classical.choice, Quot.sound]\n'OrdRanks.BoxesGap.rank_cones' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "OrdBoxesGap": "'OrdRanks.BoxesGap.linear_gap' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "OrdBoxesRate": "'OrdRanks.BoxesGap.mult_rate' depends on axioms: [propext, Classical.choice, Quot.sound]\n'OrdRanks.BoxesGap.short_room' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "OrdBuild": "'OrdRanks.achieve_small' depends on axioms: [propext, Classical.choice, Quot.sound]\n'OrdRanks.achieve_large' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "OrdCentral": "'OrdRanks.largest_spec' depends on axioms: [propext, Classical.choice, Quot.sound]\n'OrdRanks.rank_height_necessary' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "OrdClique": "",
+    "OrdCliqueProof": "'OrdRanks.Clique.Instance.Point.correct' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "OrdCompress": "'OrdRanks.D_run' depends on axioms: [propext, Classical.choice, Quot.sound]\n'OrdRanks.compressed_G' depends on axioms: [propext, Classical.choice, Quot.sound]\n'OrdRanks.state_bound' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "OrdCorollaries": "'OrdRanks.height_one' depends on axioms: [propext, Classical.choice, Quot.sound]\n'OrdRanks.full_maximum' depends on axioms: [propext, Classical.choice, Quot.sound]\n'OrdRanks.rank_span_spectrum' depends on axioms: [propext, Classical.choice, Quot.sound]\n'OrdRanks.joint_span_witness' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "OrdCriticalSpan": "'OrdRanks.isolate_span' depends on axioms: [propext, Classical.choice, Quot.sound]\n'OrdRanks.small_span_rank' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "OrdDP": "",
+    "OrdDelta": "'OrdRanks.Average.uniform_diff' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "OrdFill": "'OrdRanks.fill' depends on axioms: [propext, Classical.choice, Quot.sound]\n'OrdRanks.rank_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "OrdFull": "'OrdRanks.full_formula' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "OrdGlobalMean": "'OrdRanks.Average.score_limit' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "OrdGreedy": "'OrdRanks.deficit' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "OrdGrowth": "'OrdRanks.dimension_split' depends on axioms: [propext, Classical.choice, Quot.sound]\n'OrdRanks.growth' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "OrdHead": "'OrdRanks.head_dim' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "OrdHeight": "'OrdRanks.charge' depends on axioms: [propext, Classical.choice, Quot.sound]\n'OrdRanks.height_upper' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "OrdHeightRange": "'OrdRanks.height_spectrum' depends on axioms: [propext, Classical.choice, Quot.sound]\n'OrdRanks.height_maximum' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "OrdJoint": "'OrdRanks.joint_spectrum' depends on axioms: [propext, Classical.choice, Quot.sound]\n'OrdRanks.joint_error' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "OrdLinear": "'OrdRanks.Average.equidistribution' depends on axioms: [propext, Classical.choice, Quot.sound]\n'OrdRanks.mean_round' depends on axioms: [propext, Classical.choice, Quot.sound]\n'OrdRanks.linear_term' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "OrdLocalMean": "'OrdRanks.Average.local_limit' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "OrdLogs": "'OrdRanks.row_limit' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "OrdPath": "'OrdRanks.dim_K' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "OrdPotential": "'OrdRanks.Average.block' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "OrdPrefix": "'OrdRanks.suffix_upper' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "OrdPromise": "'OrdRanks.Clique.Instance.Point.reduction' depends on axioms: [propext, Classical.choice, Quot.sound]\n'OrdRanks.rank_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "OrdRank": "'OrdRanks.rho_iff' depends on axioms: [propext, Classical.choice, Quot.sound]\n'OrdRanks.dim_lt_size' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "OrdSchedule": "'OrdRanks.eager_rho' depends on axioms: [propext, Classical.choice, Quot.sound]\n'OrdRanks.pairs_bound' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "OrdSearch": "'OrdRanks.candidate_mem' depends on axioms: [propext, Classical.choice, Quot.sound]\n'OrdRanks.run_mem' depends on axioms: [propext, Classical.choice, Quot.sound]\n'OrdRanks.trials_bound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'OrdRanks.rows_bound' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "OrdSharpRank": "'OrdRanks.critical_bad' depends on axioms: [propext, Classical.choice, Quot.sound]\n'OrdRanks.rank_height_spectrum' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "OrdSlots": "",
+    "OrdSmallSpan": "'OrdRanks.span_two' depends on axioms: [propext, Classical.choice, Quot.sound]\n'OrdRanks.span_three' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "OrdSpan": "'OrdRanks.Ends.formula' depends on axioms: [propext, Classical.choice, Quot.sound]\n'OrdRanks.pad_span' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "OrdSpectrum": "'OrdRanks.spectrum' depends on axioms: [propext, Classical.choice, Quot.sound]\n'OrdRanks.sharp_error' depends on axioms: [propext, Classical.choice, Quot.sound]\n'OrdRanks.minimax_error' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "OrdStitch": "'Slots.stitch' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "OrdStitchHall": "'Slots.Defect.matching' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "OrdStitchRoute": "'Slots.stitch_route' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "OrdSuffix": "'OrdRanks.suffix_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]\n'OrdRanks.pre_step' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "OrdTable": "'OrdRanks.step_formula' depends on axioms: [propext, Quot.sound]\n'OrdRanks.run_ok' depends on axioms: [propext, Classical.choice, Quot.sound]\n'OrdRanks.compress_layer' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "OrdTrim": "'OrdRanks.span_K' depends on axioms: [propext, Classical.choice, Quot.sound]\n'OrdRanks.span_antichain' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "OrdValues": "'OrdRanks.G_full' depends on axioms: [propext, Classical.choice, Quot.sound]\n'OrdRanks.profile_for_value' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "Prob13": "'Step13.packing' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Step13.relative' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Step13.remainder_limit' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Step13.optimized' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "Prob13Layer": "",
+    "Prob13Matching": "'Step13.matching' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "Prob13Route": "",
+    "Prob13Scale": "",
+    "Prob13Sweep": "",
+    "ProbBase": "",
+    "ProbBirkhoff": "",
+    "ProbEstimate": "'Route.log_allowance' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "ProbEstimateBand": "'Route.volume_split' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Route.rel_allowance' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "ProbEstimateWide": "",
+    "ProbGraph": "",
+    "ProbGroups": "",
+    "ProbHeight": "'HeightRounding.appendix_one' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "ProbHeightAssign": "",
+    "ProbHeightAxes": "",
+    "ProbHeightBalance": "",
+    "ProbHeightBox": "",
+    "ProbHeightCapacity": "",
+    "ProbHeightChart": "",
+    "ProbHeightCoarse": "",
+    "ProbHeightCut": "'WideLayers.obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WideLayers.impossible' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "ProbHeightExample": "'WideLayers.example_at' depends on axioms: [propext, Classical.choice, Quot.sound]\n'WideLayers.appendix_three' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "ProbHeightGap": "",
+    "ProbHeightHall": "'HeightRounding.Charts.pack' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "ProbHeightLarge": "'HeightRounding.appendix_two_large' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "ProbHeightLimit": "'WideLayers.asymptotic' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "ProbHeightLoad": "",
+    "ProbHeightLocal": "",
+    "ProbHeightRate": "'WideLayers.polynomial_regime' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "ProbHeightScale": "",
+    "ProbHeightTree": "'HeightRounding.Box.distribute' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "ProbHeightUniform": "'HeightRounding.appendix_two' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "ProbHeightWide": "",
+    "ProbHeightWindow": "",
+    "ProbLast": "",
+    "ProbLocal": "",
+    "ProbMatching": "'TestRounding.matching' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "ProbSample": "",
+    "ProbScale": "",
+    "ProbSplit": "",
+    "ProbTail": "",
+    "ProbThin": "",
+    "ProofAudit": "Checked 199 source modules and 4157 theorem entries including private helpers\nTransitive axioms [propext, Quot.sound, Classical.choice]\nRoute.theorem_A uses all 4 checked dependencies\nRoute.theorem_B uses all 3 checked dependencies\nRoute.theorem_C uses all 4 checked dependencies\nLongChains.Critical.criterion uses all 4 checked dependencies\nLongChains.Critical.critical_window uses all 2 checked dependencies\nOrdRanks.compute_G uses all 3 checked dependencies\nOrdRanks.BoxesGap.linear_gap uses all 2 checked dependencies\n",
+    "RankCut": "'RankCut.Family.saturated_base' depends on axioms: [propext, Classical.choice, Quot.sound]\n'RankCut.Family.any_band' depends on axioms: [propext, Classical.choice, Quot.sound]\n'RankCut.Family.obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]\n'RankCut.Family.saturated' depends on axioms: [propext, Classical.choice, Quot.sound]\n'RankCut.Family.eleven' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "SharpChains": "'SymmetricChains.exists_partition' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SymmetricChains.Partition.count' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SymmetricChains.interior' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "SharpFamily": "'FourChains.card_V' depends on axioms: [propext, Classical.choice, Quot.sound]\n'FourChains.volume' depends on axioms: [propext, Classical.choice, Quot.sound]\n'FourChains.toSystem' depends on axioms: [propext, Quot.sound]\n'FourChains.upper_general' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "SharpLP": "'FourChains.components' depends on axioms: [propext, Classical.choice, Quot.sound]\n'FourChains.skeleton_size' depends on axioms: [propext, Classical.choice, Quot.sound]\n'FourChains.mix_feasible' depends on axioms: [propext, Classical.choice, Quot.sound]\n'FourChains.lambda_exact' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "SharpLoss": "'FourChains.slack_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]\n'FourChains.max_slack_limit' depends on axioms: [propext, Classical.choice, Quot.sound]\n'FourChains.slack_limit' depends on axioms: [propext, Classical.choice, Quot.sound]\n'FourChains.smaller_margin_fails' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "SharpMaximum": "'FourChains.maxChains_spec' depends on axioms: [propext, Classical.choice, Quot.sound]\n'FourChains.exceeds' depends on axioms: [propext, Classical.choice, Quot.sound]\n'FourChains.even_iff' depends on axioms: [propext, Classical.choice, Quot.sound]\n'FourChains.even_exact' depends on axioms: [propext, Classical.choice, Quot.sound]\n'FourChains.even_formula' depends on axioms: [propext, Classical.choice, Quot.sound]\n'FourChains.odd_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]\n'FourChains.uniform_gap' depends on axioms: [propext, Classical.choice, Quot.sound]\n'FourChains.maximum_eleven' depends on axioms: [propext, Classical.choice, Quot.sound]\n'FourChains.dimension_385' depends on axioms: [propext, Classical.choice, Quot.sound]\n'FourChains.dimension_jump' depends on axioms: [propext, Classical.choice, Quot.sound]\n'FourChains.dimension_386' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "SharpMiddle": "'SymmetricChains.middle_room' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SymmetricChains.odd_gap' depends on axioms: [propext, Quot.sound]\n'SymmetricChains.middle_sq' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SymmetricChains.middle_sq_lower' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "SharpPacking": "'FourChains.bit_injective' depends on axioms: [propext, Classical.choice, Quot.sound]\n'FourChains.Packing.double' depends on axioms: [propext, Classical.choice, Quot.sound]\n'FourChains.Packing.raw_injective' depends on axioms: [propext, Classical.choice, Quot.sound]\n'FourChains.Packing.admits' depends on axioms: [propext, Classical.choice, Quot.sound]\n'FourChains.even_packing' depends on axioms: [propext, Classical.choice, Quot.sound]\n'FourChains.even_lower' depends on axioms: [propext, Classical.choice, Quot.sound]\n'FourChains.odd_lower' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "SharpWallis": "'SymmetricChains.wallis_identity' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SymmetricChains.middle_limit' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "TenAssign": "'Route.packing' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "TenBoxes": "",
+    "TenBudget": "",
+    "TenC": "'Route.corollary_A1' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Route.theorem_C' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Route.exact_one' depends on axioms: [propext, Classical.choice, Quot.sound]\n'LargeBlock.leading_one' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "TenColor": "",
+    "TenCopies": "",
+    "TenCopyLimit": "'Boxes.copy_limit' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "TenCor": "",
+    "TenDP": "'OrdRanks.compute_G' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "TenDefect": "",
+    "TenDegrees": "",
+    "TenDiscrete": "'Slots.discrete' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "TenDouble": "",
+    "TenDrift": "",
+    "TenEntropy": "",
+    "TenError": "",
+    "TenExponent": "",
+    "TenFloat": "",
+    "TenGale": "",
+    "TenJump": "",
+    "TenLarge": "",
+    "TenLayer": "",
+    "TenLocal": "",
+    "TenLoss": "",
+    "TenMain": "'Route.theorem_A' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Route.theorem_B' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "TenMix": "",
+    "TenMoment": "",
+    "TenNormalize": "",
+    "TenOpt": "",
+    "TenPaint": "",
+    "TenRate": "",
+    "TenRealize": "",
+    "TenRoute": "",
+    "TenSharp": "",
+    "TenSlack": "",
+    "TenStarts": "",
+    "TenStitchAPI": "",
+    "TenStrips": "",
+    "TenSweep": "",
+    "TenTracks": "'Slots.tracks' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+    "TenTwo": "",
+    "TenTwoLP": "'Boxes.every_skeleton' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+  },
+  "mathlib_supplements": {
+    "Mathlib.Analysis.Asymptotics.SpecificAsymptotics": "07bc0e263ebef1af78637332eea311ff942bfe0f7e4da7f75b34a0afed2cb129",
+    "Mathlib.Analysis.Calculus.Deriv.Prod": "78ba6a21bda11ec1e6fa4c108620967e079dafdcc3ef99362ac7b6f038bb7e09",
+    "Mathlib.Analysis.Calculus.FDeriv.Extend": "2b8749143ac6cc5123ba60a351f017dc75090eed1e01cdc9f6a96e635972974e",
+    "Mathlib.Analysis.Calculus.InverseFunctionTheorem.ApproximatesLinearOn": "093aa6ea2b6aff8d84a6abbab735a7212bf98864324ae4e9e39db0051739a1db",
+    "Mathlib.Analysis.Calculus.InverseFunctionTheorem.Deriv": "a5a437e9800007b2ab771e341a8f2b41bfeb11eeed78f19ee99d01fbbb3de18e",
+    "Mathlib.Analysis.Calculus.InverseFunctionTheorem.FDeriv": "78f1e886e0bbc5ca29dc1916c5d20d824191a3632daf32f78345f20d82b1e701",
+    "Mathlib.Analysis.PSeries": "886cc28f5b682547b26f3db8d2d6c0bd37c2674cf3ce0d1497a26abe6edd42aa",
+    "Mathlib.Analysis.SpecialFunctions.BinaryEntropy": "aa200e3f250ee7e1546b1d5b39b34ac3ca13aa5d419faf2bfd9bbc51c0c24868",
+    "Mathlib.Analysis.SpecialFunctions.Complex.LogDeriv": "569eb78a3962fc16a3f870801ea5b0f31985b5026fc111a7ec1cfbd9014344f2",
+    "Mathlib.Analysis.SpecialFunctions.Integrals": "f9a94bc17a08f0357d6594d9071ef2d6c6328347b392c3636a5c548bdd6a18e5",
+    "Mathlib.Analysis.SpecialFunctions.Log.NegMulLog": "a507a23a71a7a84df7cf8e4f07b95d74d34176ff6860a9594b3a221fcc48df0e",
+    "Mathlib.Analysis.SpecialFunctions.Pow.Deriv": "30b109184df913f96b754cdcfd225056837c7ee00c5a46674f0a7a403f16c7f1",
+    "Mathlib.Analysis.SpecialFunctions.Stirling": "e1f52ec84878ffdad35dbadc24be7b80119491b9c5000bb9a43ea7038dafb473",
+    "Mathlib.Analysis.SpecialFunctions.Trigonometric.Arctan": "2be05cbdc3eb4efc332d9b0aafbe39b58459ab4a5a0fb81b626f71801854db28",
+    "Mathlib.Analysis.SpecialFunctions.Trigonometric.ArctanDeriv": "0a2b67e7c7ef92dfc709868812f81fd14bfc3637e10b8f69b6b76b8cf5d38cca",
+    "Mathlib.Analysis.SpecialFunctions.Trigonometric.Bounds": "cd62443d35fa73f3bd9fa4022f0d547c5ecd9ee35d4f97bedf98332065edc6fe",
+    "Mathlib.Analysis.SpecialFunctions.Trigonometric.Complex": "0ceb237bd73c64887765490d5c3ae3e1e762a3b107d4117238328a5a583b26f3",
+    "Mathlib.Analysis.SpecialFunctions.Trigonometric.ComplexDeriv": "46c3635a74d83f1bc8509993c4cc2d2203756d36131e01cf607b6f96b9f3e07b",
+    "Mathlib.Analysis.SpecialFunctions.Trigonometric.Series": "558b3e413a34454633b5252cf1efdcb550fb86e7e235664d2c07b09a16e8a26b",
+    "Mathlib.Analysis.SumOverResidueClass": "6d3c3117aef336670c20c983cfdfd07f293f751d5fef7ca5ed14855d3fac01f7",
+    "Mathlib.Data.Rat.Sqrt": "5a5c8abd04d8a6b20511a269dd2b8c87f23a6244489c5139cc81a402d2ce3ed1",
+    "Mathlib.Data.Real.Irrational": "e1f14ce6887f62d0ba4255cca6f861a7a21191db6220ccbc43bb91d96d847107",
+    "Mathlib.Data.Real.Pi.Bounds": "67d3a5938a056ee4990b529944b698477f19c5358c8ff114920b1d4f2e6042c1",
+    "Mathlib.Data.Real.Pi.Wallis": "427e2a16690c6192ba0d19e3c209320caca49a654d3be7c4e884dfdbded87e96",
+    "Mathlib.MeasureTheory.Integral.IntervalIntegral.IntegrationByParts": "861027c146abd8a3e18f407e8e32ea6d9fe48544c2040c691765eb55ab494bb1",
+    "Mathlib.NumberTheory.DiophantineApproximation.Basic": "ca522fc880df9cb013142ce063ff273e16f1d1ebcda853043d08c39a05d9b429"
+  },
+  "order": [
+    "BooleanExtensions",
+    "FourChains",
+    "ProbBase",
+    "RankCut",
+    "SharpChains",
+    "SharpMiddle",
+    "Dimension",
+    "LongBand",
+    "ProbBirkhoff",
+    "ProbLocal",
+    "BlocksSparse",
+    "LongMiddle",
+    "OrdPath",
+    "ProbTail",
+    "SharpFamily",
+    "BlocksLP",
+    "OrdRank",
+    "ProbScale",
+    "SharpPacking",
+    "TenBoxes",
+    "TenFloat",
+    "BlocksQueue",
+    "LongCone",
+    "OrdFill",
+    "ProbSample",
+    "SharpMaximum",
+    "TenGale",
+    "TenLocal",
+    "TenMix",
+    "TenMoment",
+    "TenSlack",
+    "BlocksPack",
+    "LongFamily",
+    "OrdValues",
+    "ProbGraph",
+    "SharpLP",
+    "TenError",
+    "TenTwo",
+    "BlocksBounds",
+    "LongEmbedding",
+    "LongPlan",
+    "OrdSpectrum",
+    "ProbThin",
+    "TenJump",
+    "TenOpt",
+    "TenTwoLP",
+    "BlocksDecomposition",
+    "LongGap",
+    "LongInvariant",
+    "LongMix",
+    "OrdSuffix",
+    "ProbSplit",
+    "SharpWallis",
+    "TenBudget",
+    "TenColor",
+    "TenDouble",
+    "TenLayer",
+    "LongIdentity",
+    "LongLP",
+    "LongTailGap",
+    "OrdPrefix",
+    "ProbEstimateBand",
+    "ProbGroups",
+    "SharpLoss",
+    "TenCopies",
+    "TenLarge",
+    "TenLoss",
+    "TenStarts",
+    "TenSweep",
+    "LongExamples",
+    "LongRectangle",
+    "OrdHead",
+    "ProbEstimateWide",
+    "ProbLast",
+    "TenEntropy",
+    "TenNormalize",
+    "TenSharp",
+    "LongLower",
+    "LongRemainder",
+    "LongSharp",
+    "LongWorst",
+    "OrdJoint",
+    "ProbEstimate",
+    "ProbMatching",
+    "TenRate",
+    "LongLocal",
+    "LongProduct",
+    "OrdDP",
+    "OrdSpan",
+    "Prob13Scale",
+    "TenExponent",
+    "TenRoute",
+    "LongNormal",
+    "LongTiling",
+    "OrdTable",
+    "OrdTrim",
+    "Prob13Matching",
+    "TenAssign",
+    "TenCopyLimit",
+    "LongIntegral",
+    "LongRows",
+    "OrdCompress",
+    "Prob13Layer",
+    "TenMain",
+    "LongCLT",
+    "LongPacking",
+    "OrdFull",
+    "OrdHeight",
+    "OrdSearch",
+    "Prob13Sweep",
+    "TenCor",
+    "LongMaximum",
+    "LongMills",
+    "OrdBuild",
+    "Prob13Route",
+    "ProbHeightWide",
+    "ProbHeightWindow",
+    "TenC",
+    "TenDP",
+    "LongCritical",
+    "LongInterface",
+    "LongSkeleton",
+    "OrdHeightRange",
+    "ProbHeightAssign",
+    "ProbHeightGap",
+    "LongClipped",
+    "LongCriticalUpper",
+    "LongDecimal",
+    "LongError",
+    "LongTruncation",
+    "OrdGreedy",
+    "Prob13",
+    "ProbHeightCut",
+    "ProbHeightLoad",
+    "TenStrips",
+    "LongBins",
+    "LongGaussian",
+    "LongGroups",
+    "LongLimit",
+    "OrdCentral",
+    "OrdSchedule",
+    "ProbHeight",
+    "TenTracks",
+    "LongBudget",
+    "LongCriticalPacking",
+    "LongTailIntegral",
+    "OrdSlots",
+    "ProbHeightLarge",
+    "ProbHeightLimit",
+    "TenStitchAPI",
+    "LongAlternative",
+    "LongCriterion",
+    "OrdSharpRank",
+    "OrdStitchHall",
+    "ProbHeightExample",
+    "ProbHeightLocal",
+    "TenDefect",
+    "LongAttain",
+    "LongCriticalLimit",
+    "OrdCorollaries",
+    "OrdStitchRoute",
+    "ProbHeightBox",
+    "TenDegrees",
+    "LongAllocation",
+    "LongCriticalBudget",
+    "OrdClique",
+    "OrdSmallSpan",
+    "OrdStitch",
+    "ProbHeightBalance",
+    "TenPaint",
+    "OrdCliqueProof",
+    "OrdCriticalSpan",
+    "ProbHeightTree",
+    "TenDrift",
+    "OrdPromise",
+    "ProbHeightChart",
+    "TenRealize",
+    "OrdAmplify",
+    "ProbHeightCoarse",
+    "TenDiscrete",
+    "LongFinal",
+    "OrdBoundary",
+    "OrdBoxes",
+    "OrdLogs",
+    "ProbHeightHall",
+    "OrdBoxesRate",
+    "OrdGrowth",
+    "ProbHeightAxes",
+    "OrdBoxesGap",
+    "OrdPotential",
+    "ProbHeightCapacity",
+    "OrdDelta",
+    "ProbHeightScale",
+    "OrdLocalMean",
+    "ProbHeightUniform",
+    "OrdGlobalMean",
+    "ProbHeightRate",
+    "OrdLinear",
+    "Capacity10",
+    "ProofAudit"
+  ],
+  "snapshot": "65a1677b04708e2616097d1c2166553767312bd435ea940f9521e8e1fbea6163"
+}

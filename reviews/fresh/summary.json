@@ -1,0 +1,60 @@
+{
+  "freeze": "65a1677b04708e2616097d1c2166553767312bd435ea940f9521e8e1fbea6163",
+  "project_modules": 200,
+  "supplements": 26,
+  "project_imports": 290,
+  "external_modules": 3658,
+  "diagnostics": 0,
+  "options": {
+    "decide_kernel": 11,
+    "maxHeartbeats": 136,
+    "maxRecDepth": 1,
+    "exponentiation.threshold": 1
+  },
+  "print_count": 296,
+  "print_names": 278,
+  "print_sets": {
+    "propext, Classical.choice, Quot.sound": 292,
+    "propext, Quot.sound": 4
+  },
+  "theorem_entries": 4157,
+  "theorem_names": 4152,
+  "private_theorems": 414,
+  "math_safe": 5331,
+  "safe_with_audit": 5333,
+  "duplicate_entries": 5,
+  "runtime_with_audit": 1970,
+  "math_runtime": 1366,
+  "unsafe_axioms": 222,
+  "partial": [
+    "OrdRanks.run._unsafe_rec",
+    "OrdRanks.walk._unsafe_rec",
+    "OrdRanks.copies._unsafe_rec",
+    "OrdRanks.rows._unsafe_rec"
+  ],
+  "closures": {
+    "allTheorems": 42992,
+    "allSafeDeclarations": 43932,
+    "Route.packing": 18228,
+    "Route.theorem_A": 21606,
+    "Route.corollary_A1": 22276,
+    "Route.theorem_B": 22402,
+    "Route.theorem_C": 22986,
+    "Route.exact_one": 22994,
+    "LargeBlock.leading_one": 17246,
+    "Blocks.Lambda_invariant": 10545,
+    "Blocks.rStar_invariant": 13095,
+    "Route.independent_exact": 15763,
+    "Route.dyadic_iff": 15567,
+    "Slots.discrete": 14451,
+    "LongChains.Critical.criterion": 36263,
+    "LongChains.Critical.critical_window": 36391,
+    "OrdRanks.compute_G": 4455,
+    "OrdRanks.linear_term": 36059,
+    "OrdRanks.spectrum": 5555,
+    "OrdRanks.joint_spectrum": 5817,
+    "Boxes.copy_limit": 24626,
+    "OrdRanks.BoxesGap.linear_gap": 25324
+  },
+  "empty_kernel_replayed": 43932
+}

@@ -1,0 +1,50 @@
+项目署名 / Project credits    GPT、甄喜亮、胡涵
+GPT 为本项目使用的人工智能系统。GPT is the AI system used in this project.
+
+Copyright (c) 2026 甄喜亮、胡涵
+Required Notice: Copyright (c) 2026 甄喜亮、胡涵
+
+本仓库按文件类别分别授权。下列两份许可各自适用于指定的材料。
+Different licenses apply to different parts of this repository.
+
+1. Software — PolyForm Noncommercial License 1.0.0
+
+   本项目的原创 Lean 源码、源码中的证书、Python 程序和构建脚本适用
+   PolyForm Noncommercial License 1.0.0。分发时请一并提供许可全文
+   或许可网址，并保留上方的 Required Notice。
+
+   The original Lean sources (including embedded certificates), Python
+   programs and build scripts are offered under the PolyForm Noncommercial
+   License 1.0.0. Preserve the Required Notice above and supply the terms
+   or their URL when redistributing the software.
+
+   Full license     LICENSES/PolyForm-Noncommercial-1.0.0.txt
+   Online           https://polyformproject.org/licenses/noncommercial/1.0.0
+   SPDX identifier  PolyForm-Noncommercial-1.0.0
+
+2. Manuscript and documentation — Creative Commons BY-NC 4.0
+
+   本项目的原创论文、TeX 源文件、PDF、说明文档及核验报告采用
+   知识共享署名—非商业性使用 4.0 国际许可协议。转载和改编须注明
+   作者与来源、提供许可链接，并按许可要求说明改动。
+
+   The original manuscript, TeX source, PDF, documentation and written
+   verification reports are licensed under Creative Commons Attribution-
+   NonCommercial 4.0 International. Give credit, link to the license and
+   indicate changes as required by its terms.
+
+   Full license     LICENSES/CC-BY-NC-4.0.txt
+   Online           https://creativecommons.org/licenses/by-nc/4.0/
+   SPDX identifier  CC-BY-NC-4.0
+
+3. Scope
+
+   上述授权仅及于许可方有权许可的内容。第三方材料各循其原许可。
+   如需超出相应许可范围的商业使用，请事先取得权利人的另行授权。
+   许可原文规定的允许用途及法定例外不受本说明限制。详见 NOTICE.md。
+
+   These grants cover only rights held by the licensors. Third-party
+   materials remain under their respective terms. Obtain separate permission
+   from the rights holders for commercial uses outside the applicable license.
+   Nothing here limits statutory exceptions or uses permitted by the license
+   texts. See NOTICE.md for attribution and scope.
